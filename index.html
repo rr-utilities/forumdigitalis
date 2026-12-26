@@ -4,92 +4,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Forum digitalis">
-
-    <title>Forum digitalis v.2.0</title>
+    <meta name="description" content="Plattform, um verschiedene Dinge nachzuschlagen und zu lernen, wie zum Beispiel für LaTeX, HTML, CSS, Python und vieles mehr.">
+    
+    <title>Forum digitalis</title>
     <link rel="stylesheet" href="assets/styles.css">
-
-    <link rel="icon" href="assets/pic/favicon.png" type="image/png">
-    <link rel="apple-touch-icon" href="assets/pic/favicon.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="icon" href="assets/pic/favicon.jpg" type="image/jpg">
+    <link rel="apple-touch-icon" href="assets/pic/favicon.jpg">
 </head>
 
 <body>
 
 <header class="header">
     <div class="container header-flex">
-        <h1>Forum digitalis</h1>
+        <h1><a href="index.html">Forum digitalis</a></h1>
         <nav class="navigation">
             <div class="button-group">
-                <a href="https://sites.google.com/view/r-ravinthrarasa/landing-page" class="tab" title="Kontakt" target="_blank"><i class="fa-solid fa-address-book"></i></a>
+                <a href="assets/publikationen.html" class="tab" title="Publikationen">Publikationen</a>
+                <a href="assets/suche.html" class="tab tab-icon" title="Suche" aria-label="Suche"><i class="fas fa-search"></i></a>
             </div>
         </nav>
     </div>
 </header>
 
-<div class="header-spacer"></div>
-
-<p>
-    Willkommen im…
-</p>
-
-<h1>
-    Forum digitalis
-</h1>
-<p>
-    …von Coding Utilities
-</p>
-
-<main>
-    <h2>Projekte</h2>
-
-    <div class="section">
-        <div class="projects">
-
-            <div class="project">
-                <img src="assets/pic/cover_03.jpg">
-                <div class="content">
-                    <h4>PyHub</h4>
-                    <p>VÖ: tba</p>
-                    <a href="https://rr-utilities.github.io/pyhub/" target="_blank" class="styled-link-v4">Zur Website</a>
-                </div>
-            </div>
-
-            <div class="project">
-                <img src="assets/pic/cover_01.jpg">
-                <div class="content">
-                    <h4>EdTech</h4>
-                    <p>VÖ: 04.05.2026</p>
-                    <a href="assets/edtech.html" class="styled-link-v3">Zur Website</a>
-                </div>
-            </div>
-
-            <div class="project">
-                <img src="assets/pic/cover_02.jpg">
-                <div class="content">
-                    <h4>Block1-4</h4>
-                    <p>VÖ: 06.09.2025 - 03.01.2026</p>
-                    <a href="http://rr-utilities.github.io/block1-4" target="_blank" class="styled-link-v3">Zur Website</a>
-                </div>
-            </div>
+<main class="container">
+    <section class="section">
+        <h2>Tech Stack</h2>
+        <div class="button-group">
+            <span class="tab tab-static"><i class="fa-brands fa-html5"></i> HTML5</span>
+            <span class="tab tab-static"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+            <span class="tab tab-static"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="tab tab-static"><i class="fa-solid fa-code"></i> LaTeX</span>
+            <span class="tab tab-static"><i class="fa-brands fa-python"></i> Python 3.14</span>
+            <span class="tab tab-static"><i class="fa-brands fa-github"></i> GitHub Pages</span>
         </div>
-    
-    <!-- max. 3 pro 'projects'-class -->
+    </section>
 
-    </div>
+    <section class="section">
+        <h2>Nachschlagewerke</h2>
+        <div class="projects">
+            <article class="project">
+                <img src="ency/logjs/assets/favicon.jpeg" alt="log(JS)">
+                <div class="content">
+                    <a href="ency/logjs/index.html" target="_blank" rel="noopener noreferrer" class="styled-link-v3">Zur Website</a>
+                </div>
+            </article>
 
-    <h2>Blog</h2>
+            <article class="project">
+                <img src="ency/pyhub/assets/favicon.jpg" alt="PyHub">
+                <div class="content">
+                    <a href="ency/pyhub/index.html" target="" rel="noopener noreferrer" class="styled-link-v3">Zur Website</a>
+                </div>
+            </article>
 
-    <p ><strong>04.05.2026</strong></p>
-    <p>Am ersten Mai wurde nun Forum digitalis v.2.0 veröffentlicht. Dieses Projekt war eine extrem schwere Geburt, u.a. musste die Repository aufgrund von erheblichen Fehlern und technischen Problemen am dritten Januar gelöscht und neu erstellt werden. Nach wie vor war es ziemlich ruhig hier, bis die Entscheidung fiel Block1-4 formal von Forum digitalis zu trennen, damit Forum digitalis nun eine unabhängige Plattform wird, an der man vielerlei Dinge nachschlagen kann und ohne aufwändig im mühseligen Block1-4 durchforsten zu müssen. Künftig werden auch Updates angenehmer sein und hoffentlich häufiger, da Block1-4 technisch isoliert ist. Es ist zwar im gleichen System wie Forum digitalis, aber es existiert sozusagen in "Untermiete".</p>
-    <p>Die erste Projekte sind schon in Planung und sogar veröffentlicht. Das Joint Venture zwischen Education Utilities und Coding Utilities (EdTech) wird nun heute offiziell veröffentlicht und auf Education Utilities am fünften Juni. Weitere Projekte, wie zum Beispiel PyHub, sind auf dem Weg. Weitere Informationen folgen ;)</p>
+            <article class="project">
+                <img src="ency/block1-4/assets/favicon.jpg" alt="Block1-4">
+                <div class="content">
+                    <a href="ency/block1-4/index.html" target="_blank" rel="noopener noreferrer" class="styled-link-v3">Zur Website</a>
+                </div>
+            </article>
+        </div>
+    </section>
 
+    <section class="section">
+        <h2>Toolchain</h2>
+        <div class="button-group">
+            <a href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer" class="tab" title="Visual Studio Code"><i class="fa-solid fa-terminal"></i> Visual Studio Code</a>
+            <a href="https://pages.uoregon.edu/koch/texshop/" target="_blank" rel="noopener noreferrer" class="tab" title="TeXShop"><i class="fa-solid fa-file-lines"></i> TeXShop</a>
+            <a href="https://www.jetbrains.com/pycharm/" target="_blank" rel="noopener noreferrer" class="tab" title="PyCharm"><i class="fa-brands fa-python"></i> PyCharm</a>
+            <a href="https://www.github.com/" target="_blank" rel="noopener noreferrer" class="tab" title="GitHub"><i class="fa-brands fa-github"></i> GitHub</a>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Partnerprojekte</h2>
+        <div class="projects">
+            <article class="project">
+                <img src="assets/pic/cover_fn.PNG" alt="Fachschaft Nachhilfe">
+                <div class="content">
+                    <h3>Open Library von Fachschaft Nachhilfe</h3>
+                    <a href="https://sites.google.com/view/fachschaft-nachhilfe" target="_blank" rel="noopener noreferrer" class="styled-link-v3">Zur Website</a>
+                </div>
+            </article>
+        </div>
+    </section>
 </main>
 
 <footer class="footer">
-    <h4>&copy; 2025 - 2026 Coding Utilities · <a href="https://sites.google.com/view/r-ravinthrarasa/impressum" target="_blank" class="styled-link-v2">Rechte</a></h4>
+    <p>&copy; 2025 - 2026 Code Valley · <a href="https://rr-utilities.github.io/assets/impressum.html" target="_blank" rel="noopener noreferrer" class="styled-link-v2">Impressum</a> ⋅ <a href="https://rr-utilities.github.io/changelog/forumdigitalis.html" target="_blank" rel="noopener noreferrer" class="styled-link-v2">Neuigkeiten</a></p>
 </footer>
 
 </body>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    
+    <title>Forum digitalis</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="icon" href="pic/favicon.jpg" type="image/jpg">
+    <link rel="apple-touch-icon" href="pic/favicon.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container header-flex">
+        <h1><a href="../index.html">Forum digitalis</a></h1>
+        <nav class="navigation">
+            <div class="button-group">
+                <a href="publikationen.html" class="tab" title="Publikationen">Publikationen</a>
+                <a href="suche.html" class="tab tab-icon active" title="Suche" aria-label="Suche" aria-current="page"><i class="fas fa-search"></i></a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+    <section class="main-search">
+        <h2>Suche</h2>
+        <input type="search" id="searchInput" placeholder="Suchen…" autocomplete="off" aria-label="Webseite durchsuchen">
+        <div id="results" aria-live="polite"></div>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>&copy; 2025 - 2026 Code Valley · <a href="https://rr-utilities.github.io/assets/impressum.html" target="_blank" rel="noopener noreferrer" class="styled-link-v2">Impressum</a> ⋅ <a href="https://rr-utilities.github.io/changelog/forumdigitalis.html" target="_blank" rel="noopener noreferrer" class="styled-link-v2">Neuigkeiten</a></p>
+</footer>
+
+<script>
+    const werke = [
+        { titel: "Block1-4", ort: "Startseite > Nachschlagewerke", beschreibung: "Ein Nachschlagewerk für deklarative Programmiersprachen bzw. Struktursprachen. Behandelt werden LaTeX (inkl. BibTeX, TikZ und Markdown) sowie HTML (inkl. CSS)." },
+        { titel: "PyHub", ort: "Startseite > Nachschlagewerke", beschreibung: "Ein Nachschlagewerk für Python-Projekte mit Skripten und Beispielcodes für Anfänger und Profis, vom wissenschaftlichen Rechnen bis zum grundlegenden Programmieren." },
+        { titel: "log(JS)", ort: "Startseite > Nachschlagewerke", beschreibung: "Ein Nachschlagewerk für JavaScript mit breiter Grundlage für Webdesign und Frontend Engineering." },
+
+        { titel: "Visual Studio Code", ort: "Startseite > Toolchain", beschreibung: "Vielseitiger, leichtgewichtiger Code-Editor; Standard für Webentwicklung und Skripte." },
+        { titel: "TeXShop", ort: "Startseite > Toolchain", beschreibung: "Spezialisierter LaTeX-Editor für den Mac; ideal für wissenschaftliche Dokumente und Satz." },
+        { titel: "PyCharm", ort: "Startseite > Toolchain", beschreibung: "Dedizierte IDE für Python-Entwicklung, Data Science und komplexe Backends." },
+        { titel: "GitHub", ort: "Startseite > Toolchain", beschreibung: "Plattform für cloudbasierte Versionsverwaltung, Backup und kollaboratives Code-Management." },
+
+        { titel: "Konzept 1 Webdesign", ort: "Publikationen > Konzepte", beschreibung: "Erläuterung des Konzepts: Client-seitige Datenverwaltung ohne Cloud." },
+        { titel: "Konzept 2 Webdesign", ort: "Publikationen > Konzepte", beschreibung: "Erläuterung des Konzepts: PWA auf HTML-Basis anstatt Apps mit Swift/Kotlin." },
+
+        { titel: "Open Library von Fachschaft Nachhilfe", ort: "Startseite > Partnerprojekte", beschreibung: "Dieses Partnerprojekt umfasst eine grosse Bibliothek im MINT-Bereich und weitere Hilfsmittel für den Schulalltag." },
+    ];
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

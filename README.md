@@ -1,19 +1,40 @@
+<div align="center">
+
 # Forum digitalis
-Digitale Plattform fürs Erlernen oder auch Nachschlagen von Coding-verwandten Sachen (LaTeX, HTML, Python uvm.).
 
-**Was ist die Aufgabe des Projekts?**
-Das Projekt sollte Menschen helfen, die entweder mit dem Coden beginnen wollen, sei es LaTeX, HTML oder Python, oder schon coden können, aber etwas nachschlagen müssen. Somit ist es ein intuitives step-by-step Lernmodul und gleichzeitig ein Nachschlagewerk. 
+### LaTeX, TikZ, HTML, CSS, Python, JavaScript
 
-**Warum ist das Projekt sinnvoll?**
-Die Digitalisierung schreitet voran und somit auch digitale Dinge wie das Coden und deren Produkte, wie z.B. HTML-Webseiten (mit CSS und JavaScript) oder auch LaTeX-Dokumente, was nicht direkt "Coden" ist, aber können darf man das trotzdem. Somit hat jeder _kostenlosen_ Zugang zum Coden und Co.
+<br>
 
-**Wer verwaltet das Projekt und trägt dazu bei?**
-Ich bin der einzige, der dieses Projekt verwaltet. Bei Anmerkungen und Co.: E-Mail-Adresse, siehe Profil
+![Version](https://img.shields.io/badge/Version-3.0-1f1f1f?style=for-the-badge)
+![Urheber](https://img.shields.io/badge/Urheber-RR%20Utilities-1f1f1f?style=for-the-badge)
+
+</div>
 
 ---
 
-**Forum digitalis Agenda**
-Der ganze Inhalt wird auf dieser Website zugänglich sein, aber es wird nicht alles auf einmal veröffentlicht:
+## Beschreibung
+
+Forum digitalis ist ein Plattform fürs Nachschlagen oder Erlernen von Struktursprachen, wie zum Beispiel LaTeX und HTML, oder auch Programmiersprachen, wie zum Beispiel Python und JavaScript. Ebenfalls gibt es Vorlagen, Beispielcodes, Skripte, Miniprojekte etc., die das Nachschlage- und/oder Lernerlebnis verbessern sollte.
+
+<br>
+
+> Fokus auf Webdesign und Programmieren
+
+---
+
+## Inhalte
+
+|  | Beschreibung |
+|---|---|
+| **Block1-4** | Nachschlagewerk für LaTeX, HTML, etc. |
+| **PyHub** | Nachschlagewerk für Python |
+| **logJS** | Nachschlagewerk für JavaScript |
+
+---
+
+## Updates
+
 1. Veröffentlichung (06.09.2025 - 03.01.2026, v.1.0): Grundlegende Webseitenstruktur inkl. Veröffentlichung Block 1-4
-2. Veröffentlichung (01.05.2026, v.2.0): Veröffentlichung der neuen Version der Startseite und generelle Restrukturiereung.
-3. Veröffentlicung (tba): Veröffentlichung von PyHub
+2. Veröffentlichung (01.05.2026, v.2.0): Veröffentlichung der neuen Version der Startseite und generelle Restrukturiereung
+3. Veröffentlicung (09.09.2027, v.3.0): Komplettes Rework von Forum digitalis mit der Veröffentlichung von neuen Projekten
